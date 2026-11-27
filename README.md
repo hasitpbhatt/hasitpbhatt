@@ -19,7 +19,7 @@ Staff Software Engineer at Uber. I build things end to end — mostly small, sha
 
 **[The IB Resources](https://theibresources-by4.pages.dev)** — original study notes, an assessment hub, and a free teacher toolkit for environmental systems, ecology, and biology.
 
-**[hasit.md](https://md.hasit.in)** — one learning per file. A Naval-gated knowledge vault.
+**[hasit.md](https://github.com/hasitpbhatt/hasit.md)** — one learning per file. A Naval-gated knowledge vault.
 
 ---
 
